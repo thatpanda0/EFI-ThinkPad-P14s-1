@@ -39,4 +39,4 @@ If you don't have the same devices, DON'T USE THIS!!! It won't boot (shocking)
 * Thunderbolt ports
 * Trackpad (technically works, absolutely terrible to use)
 * External HDMI output (likely also issue with iGPU)
-
+* Touchscreen
