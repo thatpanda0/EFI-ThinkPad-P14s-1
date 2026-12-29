@@ -1,11 +1,11 @@
 # EFI-ThinkPad-P14s-1 (Alpha)
 
-Booting macOS Sonoma on the ThinkPad P14s Gen 1, 20S5-XXXXX device model.  
-Do not seriously use this, it barely works at all yet. 
+macOS Sequoia 15.x.x on 20S5-XXXXX! 
+
 ### Device information
 
 #### Required
-If you don't have the same devices, DON'T USE THIS!!! Your USB drive will not boot. 
+If you don't have the same devices, DON'T USE THIS!!! It won't boot (shocking) 
 
 * i7-10610U @ 1.80 GHz (comes with Intel UHD Graphics 620)
 * Intel Wi-Fi 6 AX201 M.2
@@ -18,19 +18,25 @@ If you don't have the same devices, DON'T USE THIS!!! Your USB drive will not bo
 
 ### Working (tested)
 
-* Booting into macOS Recovery (Sonoma)
 * Battery percentage
-* OpenCore Boot Picker GUI
-* Keyboard and trackpad (trackpad is slow)
+* CPU, RAM recognised
+* CPU power management
+* Display
+* Keyboard
+* WiFi
+* Audio
+* Camera (looks weird though)
 
-### Untested
+### Untested/partial
 
-* Bluetooth (5.1)
-* Port mapping (theoretically works)
+* Graphics acceleration (UHD 620)
+* Disabling dGPU (still drains some power)
+* Bluetooth
+* All USB-A ports work, all USB-C ports work (no Thunderbolt)
 
 ### Not working
 
-* Wi-Fi (should be AirportItlwm)
-* Graphics acceleration
-
+* Thunderbolt ports
+* Trackpad (technically works, absolutely terrible to use)
+* External HDMI output (likely also issue with iGPU)
 
