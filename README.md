@@ -31,12 +31,11 @@ If you don't have the same devices, DON'T USE THIS!!! It won't boot (shocking)
 
 * Graphics acceleration (UHD 620)
 * Disabling dGPU (still drains some power)
-* All USB-A ports work, all USB-C ports work (no Thunderbolt)
+* All USB-A ports work, all USB-C ports work (no Thunderbolt), HDMI works
 * Absolutely horrible battery life (~1h50m)
 
 ### Not working
 
 * Thunderbolt ports
-* External HDMI output (likely also issue with iGPU)
 * Touchscreen
 * Bluetooth (can't discover devices)
