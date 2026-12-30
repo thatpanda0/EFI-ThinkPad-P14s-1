@@ -1,6 +1,6 @@
-# EFI-ThinkPad-P14s-1 (Alpha)
+# EFI-ThinkPad-P14s-1 (Beta)
 
-macOS Sequoia 15.x.x on 20S5-XXXXX! 
+macOS Sequoia 15.8.5 on ThinkPad P14s Gen 1 20S5-01100
 
 ### Device information
 
@@ -18,25 +18,25 @@ If you don't have the same devices, DON'T USE THIS!!! It won't boot (shocking)
 
 ### Working (tested)
 
-* Battery percentage
-* CPU, RAM recognised
-* CPU power management
-* Display
-* Keyboard
-* WiFi
+* Battery percentage (VirtualSMC.kext, SMCBatteryManager.kext)
+* CPU, RAM recognised (Not much to say here)
+* CPU power management (CPUFriend, CPUFriendDataProvider.kext)
+* Display (Not much to say here)
+* Keyboard, trackpad (VoodooPS2, VoodooSMBus, VooDooRMI.kext)
+* WiFi (laobamac Airportitlwm.kext)
 * Audio
-* Camera (looks weird though)
+* Camera (low resolution)
 
 ### Untested/partial
 
 * Graphics acceleration (UHD 620)
 * Disabling dGPU (still drains some power)
-* Bluetooth
 * All USB-A ports work, all USB-C ports work (no Thunderbolt)
+* Absolutely horrible battery life (~1h50m)
 
 ### Not working
 
 * Thunderbolt ports
-* Trackpad (technically works, absolutely terrible to use)
 * External HDMI output (likely also issue with iGPU)
 * Touchscreen
+* Bluetooth (can't discover devices)
